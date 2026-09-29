@@ -3,20 +3,12 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F7F7F7&width=435&lines=Initializing+labontese.sys...;Loading+Architect+Modules...;System+Online.&center=true&vCenter=true" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&width=435&lines=Initializing+labontese.sys...;Loading+Architect+Modules...;System+Online.&center=true&vCenter=true" alt="Typing SVG" />
 </div>
 
 <p align="center">
   <em>Infrastructure architect & operator — sovereign cloud platforms, accessibility tooling, and enterprise-grade homelabs.<br/>Hardware at heart, developer by quirk: I keep systems running and build the automation, observability, and tooling that make operations smart.</em>
 </p>
-
-<div align="center">
-  <a href="https://github.com/labontese">
-    <img src="https://img.shields.io/github/followers/labontese?label=Followers&style=flat-square&color=0d1117&labelColor=0d1117" alt="GitHub Followers" />
-  </a>
-</div>
-
-<br/>
 
 <table>
   <tr>
@@ -30,7 +22,7 @@
       <h3>🔥 Contribution Integrity (Streak)</h3>
       <div align="center">
         <a href="https://github.com/labontese">
-          <img src="https://github-readme-streak-stats.herokuapp.com/?user=labontese&theme=dark&hide_border=true&background=0d1117" alt="GitHub Streak Stats" height="135" />
+          <img src="https://streak-stats.demolab.com/?user=labontese&theme=dark&hide_border=true&background=0d1117" alt="GitHub Streak Stats" height="135" />
         </a>
       </div>
     </td>
@@ -49,6 +41,18 @@
   <img src="https://img.shields.io/badge/Open_to-LIA_%2F_Internship_2027-2d6a4f?style=for-the-badge" alt="Open to LIA / Internship 2027" />
   <img src="https://img.shields.io/badge/Location-J%C3%B6nk%C3%B6ping_%26_Remote-0d1117?style=for-the-badge" alt="Jönköping & Remote" />
 </div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| **[claude-code-telemetry](https://github.com/Labontese/claude-code-telemetry)** | Local token-usage dashboard for Claude Code. | Python · Docker |
+| **[ISCX26-vm-provisioner](https://github.com/Labontese/ISCX26-vm-provisioner)** | One-command Proxmox VMs: cloud-init, static IP, SSH keys, Tailscale/Cloudflare Tunnel. | Bash · Proxmox |
+| **[ovs-lab](https://github.com/Labontese/ovs-lab)** | Open vSwitch sandbox: port mirroring, OpenFlow, sFlow and VLANs in an isolated bridge. | OVS · Proxmox |
+| **[server-example](https://github.com/Labontese/server-example)** | Production-ready single-server Docker Compose stack behind Traefik v3. | Docker · Traefik |
+| **[redblue-homelab-agents](https://github.com/Labontese/redblue-homelab-agents)** | Red and blue team agents running a purple-team loop against my own homelab. | Claude Code · Security |
 
 ---
 
@@ -156,13 +160,7 @@ graph TD
 
 - **Core Switching**: ![Juniper](https://img.shields.io/badge/Juniper-EX4200_VC-blue?style=flat-square&logo=junipernetworks&logoColor=white) ![Quanta](https://img.shields.io/badge/Quanta-LB6M-black?style=flat-square) (24x 10GbE SFP+)
 - **Virtualization**: ![Proxmox](https://img.shields.io/badge/Proxmox_VE-Cluster-E57000?style=flat-square&logo=proxmox&logoColor=white) with ![PBS](https://img.shields.io/badge/Proxmox_Backup-Server-E57000?style=flat-square&logo=proxmox&logoColor=white)
-- **VLAN Matrix**:
-    - `VLAN 10`: Management
-    - `VLAN 20`: Enterprise Servers (Proxmox, TrueNAS)
-    - `VLAN 30/40/50`: Segmented Client & Service Tiers
-    - `VLAN 60/70/80`: Infrastructure & Lab Scopes
-    - `VLAN 85/86`: Secure Trusted Users & Guest Access
-    - `VLAN 90`: Isolated Corporate Infra (HolmDigital)
+- **Segmentation**: 11 VLANs separating management, servers, clients, lab scopes, guest access and an isolated corporate zone
 - **Compute Stack**: ![K3s](https://img.shields.io/badge/Kubernetes-K3s-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-Swarm/Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ## 🛠️ Enterprise Software Stack
@@ -191,6 +189,3 @@ The homelab is where I learn; this is where it ships. I design & operate **Holm 
 
 ---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=labontese&style=flat-square&color=0d1117&label=Profile+Views" alt="Profile Views" />
-</div>
