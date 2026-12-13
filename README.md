@@ -19,11 +19,12 @@
 
 ## 🔑 keyroster: current main project
 
-**[keyroster](https://github.com/Labontese/keyroster)** is a self-hosted SSH certificate authority and access roster, written in Go. It issues, renews and revokes OpenSSH certificates, finds the plain SSH keys that still grant access outside the CA, and keeps a tamper-evident audit log, so you can answer *who has access to what* at any moment and revoke it immediately.
+**[keyroster](https://github.com/Labontese/keyroster)** is a self-hosted SSH certificate authority and access roster, written in Go. It issues, renews and revokes short-lived OpenSSH certificates and keeps a tamper-evident audit log, so you can answer *who has access to what* and take that access away. Hosts pick up a revocation about a minute later, on their next poll.
 
 - **Trust core:** an offline trust root, a separate signer process that holds the CA keys, and a Merkle audit log that can be verified across key changes.
-- **Hardware-backed keys:** end-to-end tests against PKCS#11, TPM and PIV (smart card) signers.
+- **Hardware-backed keys:** PKCS#11, TPM and PIV (smart card) backends, tested in CI against simulated hardware. Validation on real devices remains to be done.
 - **Supply chain:** CI, CodeQL, OpenSSF Scorecard and Dependabot on every change; 130+ pull requests so far.
+- **Planned:** finding the plain SSH keys that still grant access outside the CA, and two-person approval.
 - **Status:** pre-alpha, developed in public, Apache 2.0.
 
 [![CI](https://github.com/Labontese/keyroster/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Labontese/keyroster/actions/workflows/ci.yml)
