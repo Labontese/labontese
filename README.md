@@ -64,13 +64,13 @@ Coursework is built as code on my own Proxmox cluster:
 
 ## 🧭 What I have worked with
 
-| Area | Use regularly | Have explored |
+| Area | Work with regularly | Have explored |
 | :--- | :--- | :--- |
 | **Virtualisation & automation** | Proxmox VE, Terraform, cloud-init | Ansible, Windows templates |
 | **Containers** | Docker, Docker Compose, Traefik | K3s (Kubernetes) |
 | **Networking** | pfSense, Juniper EX, VLANs, Tailscale, Cloudflare Tunnel | Open vSwitch, OpenFlow, OpenWrt, phpIPAM |
 | **Systems** | Linux, Windows | Windows Server, Active Directory, Samba |
-| **Identity & security** | SSH access as code, Authelia 2FA | SSH certificates, OpenLDAP, Wazuh |
+| **Identity & security** | SSH certificates, SSH access as code, Authelia 2FA | OpenLDAP, Wazuh |
 | **Observability** | Grafana, Prometheus, Loki | VictoriaMetrics, sFlow |
 | **Cloud** | Hetzner, Cloudflare | Azure |
 | **Code & tools** | TypeScript, Bash, PowerShell, Git, GitHub Actions | Go, Python, Forgejo, n8n, local LLMs with Ollama |
