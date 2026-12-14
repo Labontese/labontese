@@ -17,15 +17,19 @@
 
 ---
 
-## 🔑 keyroster: current main project
+## 🔑 certlease: current main project
 
-**[keyroster](https://github.com/Labontese/keyroster)** is a self-hosted SSH certificate authority and access roster, written in Go. It issues, renews and revokes short-lived OpenSSH certificates and keeps a tamper-evident audit log, so you can answer *who has access to what* and take that access away. Hosts pick up a revocation about a minute later, on their next poll.
+**[certlease](https://certlease.tech)** (formerly keyroster, [source on GitHub](https://github.com/Labontese/keyroster)) is a self-hosted SSH certificate authority and access roster, written in Go. It issues, renews and revokes short-lived OpenSSH certificates and keeps a tamper-evident audit log, so you can answer *who has access to what* and take that access away. Hosts pick up a revocation about a minute later, on their next poll.
 
 - **Trust core:** an offline trust root, a separate signer process that holds the CA keys, and a Merkle audit log that can be verified across key changes.
+- **Certificates for people, hosts and machines:** passkey login for people, certificates that hosts renew by themselves, and identities for automation such as CI runners.
+- **Key rotation:** planned changes of the CA keys and the log key, and emergency replacement of a compromised CA key.
 - **Hardware-backed keys:** PKCS#11, TPM and PIV (smart card) backends, tested in CI against simulated hardware. Validation on real devices remains to be done.
-- **Supply chain:** CI, CodeQL, OpenSSF Scorecard and Dependabot on every change; 130+ pull requests so far.
+- **Supply chain:** CI, CodeQL, OpenSSF Scorecard and Dependabot; 140+ merged pull requests so far.
 - **Planned:** finding the plain SSH keys that still grant access outside the CA, and two-person approval.
-- **Status:** pre-alpha, developed in public, Apache 2.0.
+- **Status:** pre-alpha, developed in public, Apache 2.0. No release and no independent security review yet, and much of it has not been run on real hosts.
+
+Read the [architecture and threat model](https://certlease.tech/security) or the [design decisions](https://github.com/Labontese/keyroster/blob/main/docs/adr/README.md).
 
 [![CI](https://github.com/Labontese/keyroster/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Labontese/keyroster/actions/workflows/ci.yml)
 [![E2E](https://github.com/Labontese/keyroster/actions/workflows/e2e.yml/badge.svg?branch=main)](https://github.com/Labontese/keyroster/actions/workflows/e2e.yml)
