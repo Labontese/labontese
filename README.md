@@ -11,7 +11,7 @@
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Open_to-LIA_%2F_Internship_2027-2d6a4f?style=for-the-badge" alt="Open to LIA / Internship 2027" />
+  <img src="https://img.shields.io/badge/Open_to-LIA_%2F_Internship%2C_autumn_2027-2d6a4f?style=for-the-badge" alt="Open to LIA / Internship, autumn 2027" />
   <img src="https://img.shields.io/badge/Location-J%C3%B6nk%C3%B6ping_%26_Remote-0d1117?style=for-the-badge" alt="Jönköping & Remote" />
 </div>
 
