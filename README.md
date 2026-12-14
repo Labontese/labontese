@@ -27,6 +27,7 @@
 - **Hardware-backed keys:** PKCS#11, TPM and PIV (smart card) backends, tested in CI against simulated hardware. Validation on real devices remains to be done.
 - **Supply chain:** CI, CodeQL, OpenSSF Scorecard and Dependabot; 140+ merged pull requests so far.
 - **Planned:** finding the plain SSH keys that still grant access outside the CA, and two-person approval.
+- **How it is built:** AI agents write much of the code. I decide what to build, make the architecture and security decisions, and set the requirements for tests and review.
 - **Status:** pre-alpha, developed in public, Apache 2.0. No release and no independent security review yet, and much of it has not been run on real hosts.
 
 Read the [architecture and threat model](https://certlease.tech/security) or the [design decisions](https://github.com/Labontese/keyroster/blob/main/docs/adr/README.md).
@@ -58,6 +59,21 @@ Coursework is built as code on my own Proxmox cluster:
 | **[ovs-lab](https://github.com/Labontese/ovs-lab)** | Open vSwitch sandbox: port mirroring, OpenFlow, sFlow and VLANs in an isolated bridge. | OVS · Proxmox |
 | **[server-example](https://github.com/Labontese/server-example)** | Single-server Docker Compose stack behind Traefik v3 with auto-SSL and monitoring. | Docker · Traefik |
 | **[redblue-homelab-agents](https://github.com/Labontese/redblue-homelab-agents)** | Red and blue team agents running a purple-team loop against my own homelab. | Security · Automation |
+
+---
+
+## 🧭 What I have worked with
+
+| Area | Use regularly | Have explored |
+| :--- | :--- | :--- |
+| **Virtualisation & automation** | Proxmox VE, Terraform, cloud-init | Ansible, Windows templates |
+| **Containers** | Docker, Docker Compose, Traefik | K3s (Kubernetes) |
+| **Networking** | pfSense, Juniper EX, VLANs, Tailscale, Cloudflare Tunnel | Open vSwitch, OpenFlow, OpenWrt, phpIPAM |
+| **Systems** | Linux, Windows | Windows Server, Active Directory, Samba |
+| **Identity & security** | SSH access as code, Authelia 2FA | SSH certificates, OpenLDAP, Wazuh |
+| **Observability** | Grafana, Prometheus, Loki | VictoriaMetrics, sFlow |
+| **Cloud** | Hetzner, Cloudflare | Azure |
+| **Code & tools** | TypeScript, Bash, PowerShell, Git, GitHub Actions | Go, Python, Forgejo, n8n, local LLMs with Ollama |
 
 ---
 
@@ -102,9 +118,9 @@ graph TD
 
 ## ☁️ Production: Holm Digital
 
-I design and operate the production stack for Holm Digital on a Hetzner dedicated server: Traefik with automatic TLS, Authelia 2FA, 21 containerised services on three isolated networks, Prometheus, Loki and Grafana, and age-encrypted offsite backups.
+I set up the production stack for Holm Digital on a Hetzner dedicated server, and I run and maintain it: Traefik with automatic TLS, Authelia 2FA, 21 containerised services on three isolated networks, Prometheus, Loki and Grafana, and age-encrypted offsite backups.
 
-I am also lead developer of the open-source [HolmDigital A11y Suite](https://github.com/holmdigital/a11y-hd), which maps WCAG failures to national accessibility law:
+I also develop the open-source [HolmDigital A11y Suite](https://github.com/holmdigital/a11y-hd), which maps WCAG failures to national accessibility law:
 [`@holmdigital/engine`](https://www.npmjs.com/package/@holmdigital/engine) ·
 [`@holmdigital/components`](https://www.npmjs.com/package/@holmdigital/components) ·
 [`@holmdigital/standards`](https://www.npmjs.com/package/@holmdigital/standards)
