@@ -19,7 +19,7 @@
 
 ## 🔑 certlease: current main project
 
-**[certlease](https://certlease.tech)** (formerly keyroster, [source on GitHub](https://github.com/Labontese/keyroster)) is a self-hosted SSH certificate authority and access roster, written in Go. It issues, renews and revokes short-lived OpenSSH certificates and keeps a tamper-evident audit log, so you can answer *who has access to what* and take that access away. Hosts pick up a revocation about a minute later, on their next poll.
+**[certlease](https://certlease.tech)** ([source on GitHub](https://github.com/Labontese/certlease)) is a self-hosted SSH certificate authority and access roster, written in Go. It issues, renews and revokes short-lived OpenSSH certificates and keeps a tamper-evident audit log, so you can answer *who has access to what* and take that access away. Hosts pick up a revocation about a minute later, on their next poll.
 
 - **Trust core:** an offline trust root, a separate signer process that holds the CA keys, and a Merkle audit log that can be verified across key changes.
 - **Certificates for people, hosts and machines:** passkey login for people, certificates that hosts renew by themselves, and identities for automation such as CI runners.
@@ -30,11 +30,11 @@
 - **How it is built:** AI agents write much of the code. I decide what to build, make the architecture and security decisions, and set the requirements for tests and review.
 - **Status:** pre-alpha, developed in public, Apache 2.0. No release and no independent security review yet, and much of it has not been run on real hosts.
 
-Read the [architecture and threat model](https://certlease.tech/security) or the [design decisions](https://github.com/Labontese/keyroster/blob/main/docs/adr/README.md).
+Read the [architecture and threat model](https://certlease.tech/security) or the [design decisions](https://github.com/Labontese/certlease/blob/main/docs/adr/README.md).
 
-[![CI](https://github.com/Labontese/keyroster/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Labontese/keyroster/actions/workflows/ci.yml)
-[![E2E](https://github.com/Labontese/keyroster/actions/workflows/e2e.yml/badge.svg?branch=main)](https://github.com/Labontese/keyroster/actions/workflows/e2e.yml)
-[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Labontese/keyroster/badge)](https://scorecard.dev/viewer/?uri=github.com/Labontese/keyroster)
+[![CI](https://github.com/Labontese/certlease/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Labontese/certlease/actions/workflows/ci.yml)
+[![E2E](https://github.com/Labontese/certlease/actions/workflows/e2e.yml/badge.svg?branch=main)](https://github.com/Labontese/certlease/actions/workflows/e2e.yml)
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Labontese/certlease/badge)](https://scorecard.dev/viewer/?uri=github.com/Labontese/certlease)
 
 ---
 
